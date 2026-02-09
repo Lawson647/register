@@ -1,0 +1,16 @@
+{
+  "name": "Factory Eats",
+  "short_name": "Factory Eats",
+  "description": "Restaurant virtuel - Partenaires recherchés partout en France",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAFA",
+  "theme_color": "#FF6B35",
+  "icons": [
+    {
+      "src": "/static/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
